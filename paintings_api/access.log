@@ -1,0 +1,17 @@
+[0mGET /api/paintings [32m200[0m 4.706 ms - 943[0m
+[0mGET /api/paintings [32m200[0m 1.028 ms - 943[0m
+[0mOPTIONS /api/paintings [32m204[0m 0.261 ms - 0[0m
+[0mPOST /api/paintings [32m201[0m 6.284 ms - 194[0m
+[0mGET /api/paintings [32m200[0m 0.632 ms - 1114[0m
+[0mGET /api/paintings [32m200[0m 0.748 ms - 1114[0m
+[0mDELETE /api/paintings/6 [32m200[0m 16.930 ms - 25[0m
+[0mGET /api/paintings [32m200[0m 1.029 ms - 943[0m
+[0mGET /api/paintings [32m200[0m 0.574 ms - 943[0m
+[0mGET /api/paintings [32m200[0m 10.086 ms - 943[0m
+[0mGET /api/paintings [32m200[0m 0.948 ms - 943[0m
+[0mOPTIONS /api/paintings [32m204[0m 0.227 ms - 0[0m
+[0mPOST /api/paintings [32m201[0m 8.304 ms - 196[0m
+[0mGET /api/paintings [32m200[0m 0.607 ms - 1114[0m
+[0mGET /api/paintings [32m200[0m 0.796 ms - 1114[0m
+[0mDELETE /api/paintings/7 [32m200[0m 6.310 ms - 25[0m
+[0mGET /api/paintings [32m200[0m 1.089 ms - 943[0m

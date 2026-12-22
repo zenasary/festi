@@ -1,0 +1,27 @@
+<!--
+/*
+* File: app.html
+* Author: Saryeddine Zena
+* Copyright: 2026, Saryeddine Zena
+* Date: 2026-12-22
+* Github: https://github.com/zenasary
+* Licenc: MIT
+*/
+-->
+
+<nav class="navbar navbar-expand bg-body-tertiary border-bottom mb-4">
+  <div class="container">
+    <a routerLink="home" class="navbar-brand">
+      <i class="bi bi-palette"></i> Festi
+    </a>
+    <div class="navbar-nav">
+      <a routerLink="home" class="nav-link">Főoldal</a>
+      <a routerLink="painting" class="nav-link">Festmények</a>
+      <a routerLink="about" class="nav-link">Névjegy</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <router-outlet />
+</div>
